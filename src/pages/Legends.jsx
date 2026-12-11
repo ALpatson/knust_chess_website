@@ -47,7 +47,7 @@ const legendsData = [
     id: 2,
     name: 'Alexis Baffour Owusu Annor',
     title: 'The Grandmaster Lead',
-    description: 'Our President, who leads by example on and off the board with strategic dominance.',
+    description: 'Club President (2025-2026), who leads by example on and off the board with strategic dominance.',
     achievements: [
       "Winner, KCC Blitz Royal (2025)",
       "Champion, GUSA Games (2025)",
@@ -98,7 +98,7 @@ const legendsData = [
     id: 15,
     name: 'Precious Paulina Adjei',
     title: 'The Strategic Mind',
-    description: 'Our General Secretary and a core force in female competitive chess who secured 3rd Place in the maiden Queen\'s Tournament.',
+    description: 'General Secretary (2025-2026) and a core force in female competitive chess who secured 3rd Place in the maiden Queen\'s Tournament.',
     achievements: [
       "3rd Place, Maiden Queen's Tournament (2026)",
       "General Secretary, KNUST Chess Club (2025-2026)"
@@ -157,7 +157,8 @@ const legendsData = [
     achievements: [
       "2nd Place, Maiden Queen's Tournament (2026)"
     ],
-    image: null
+    image: '/legends/abena.jpeg',
+    imgClass: 'object-[44%_62%] origin-[44%_62%] scale-[1.65] group-hover:scale-[1.75]'
   },
   {
     id: 11,
@@ -214,7 +215,7 @@ const Legends = () => {
             {/* Image Section */}
             <div className="md:w-2/5 bg-gray-800 relative min-h-[300px] border-r border-white/10 overflow-hidden">
               {legend.image ? (
-                <img src={legend.image} alt={legend.name} className="w-full h-full object-cover grayscale-0 md:grayscale md:group-hover:grayscale-0 transition-all duration-700 transform group-hover:scale-105" />
+                <img src={legend.image} alt={legend.name} className={`w-full h-full object-cover grayscale-0 md:grayscale md:group-hover:grayscale-0 transition-all duration-700 transform ${legend.imgClass || 'group-hover:scale-105'}`} />
               ) : (
                 <div className="absolute inset-0 flex flex-col items-center justify-center text-white/20 group-hover:text-white/40 transition-colors">
                   <span className="text-6xl mb-4">♕</span>

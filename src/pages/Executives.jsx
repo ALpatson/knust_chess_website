@@ -1,18 +1,18 @@
 import { motion } from 'framer-motion';
 
 const executives = [
-  { id: 1, name: 'Alexis Baffour Owusu Annor', role: 'President', piece: '♔ King', quote: '"Strategy is everything."', img: '/executives/president.jpeg' },
-  { id: 2, name: 'Alpatson Cobbina Siaw', role: 'Vice President', piece: '♕ Queen', quote: '"Control the center."', img: '/executives/Vice_president.jpeg' },
-  { id: 3, name: 'Precious Paulina Adjei', role: 'Secretary', piece: '♗ Bishop', quote: '"🥉 3rd Place, Maiden Queen\'s Tournament (2026)"', img: '/executives/precious.jpeg' },
+  { id: 1, name: 'Emmanuel Nana Kofi Oppong', role: 'President', piece: '♔ King', quote: '"Perfect coordination is the key to victory."', img: '/executives/Emmanuel Nana Kofi Oppong_president 2026_2027.png', imgPosition: 'object-top' },
+  { id: 2, name: 'Blay-Miezah Lemuel Ackah', role: 'Vice President', piece: '♕ Queen', quote: '"Control the center."', img: '/executives/Blay-Miezah Lemuel Ackah.png', imgPosition: 'object-top' },
+  { id: 3, name: 'Hermiony Otopabea Adarkwa', role: 'Secretary', piece: '♗ Bishop', quote: '"Precision and timing."', img: '/executives/Hermiony Otopabea Adarkwa.png', imgPosition: 'object-top' },
   { id: 4, name: 'Jubilee Roxsanne Bleboo', role: 'Financial Sec.', piece: '♖ Rook', quote: '"🥇 Champion, Maiden Queen\'s Tournament (2026)"', img: '/executives/Jubilee_Roxsanne_Bleboo.jpeg' },
-  { id: 5, name: 'Queenstar Esenam Adjoa Sobo', role: 'Media Officer', piece: '♘ Knight', quote: '"Unpredictable moves."', img: '/executives/Media.jpeg' },
-  { id: 6, name: 'Emmanuel Nana Kofi Oppong', role: 'Organising Sec.', piece: '♗ Bishop', quote: '"Perfect coordination is the key to victory."', img: '/executives/organising_secretary.jpeg' },
+  { id: 5, name: 'Joel Ekow Ansah', role: 'Organising Sec.', piece: '♘ Knight', quote: '"Every piece has its moment."', img: null },
 ];
 
 const Executives = () => {
   return (
     <div className="py-20 px-4 max-w-7xl mx-auto min-h-screen">
       <div className="text-center mb-16">
+        <span className="text-xs font-bold uppercase tracking-[0.3em] text-chess-accent block mb-3">2026 / 2027 Administration</span>
         <h1 className="text-4xl md:text-5xl font-bold uppercase tracking-widest mb-4">The Royal Court</h1>
         <p className="text-chess-accent max-w-2xl mx-auto">
           Meet the minds guiding the KNUST Chess Club. Our executive board operates with the precision and foresight of Grandmasters.
@@ -39,7 +39,7 @@ const Executives = () => {
               <div className="relative z-10 p-8 flex flex-col items-center text-center h-full">
                 <div className="w-32 h-32 rounded-full overflow-hidden border-2 border-white/20 mb-6 bg-gray-800 relative group-hover:border-white transition-colors duration-300">
                   {exec.img ? (
-                    <img src={exec.img} alt={exec.name} className="w-full h-full object-cover grayscale-0 md:grayscale md:group-hover:grayscale-0 transition-all duration-500" />
+                    <img src={exec.img} alt={exec.name} className={`w-full h-full object-cover ${exec.imgPosition || 'object-center'} grayscale-0 md:grayscale md:group-hover:grayscale-0 transition-all duration-500`} />
                   ) : (
                     <div className="w-full h-full flex items-center justify-center text-4xl text-white/50">
                       {exec.piece.split(' ')[0]}
@@ -66,10 +66,10 @@ const Executives = () => {
         </div>
       </div>
 
-      {/* Current Administration Achievements */}
+      {/* 2025-2026 Administration Achievements */}
       <div className="mt-32 mb-16">
         <div className="text-center mb-12">
-          <h2 className="text-2xl font-bold uppercase tracking-widest mb-4">Administration Achievements</h2>
+          <h2 className="text-2xl font-bold uppercase tracking-widest mb-4">2025-2026 Administration Achievements</h2>
           <div className="h-1 w-20 bg-chess-accent mx-auto" />
         </div>
         
@@ -110,6 +110,17 @@ const Executives = () => {
 
         <div className="space-y-24">
           {[
+            {
+              year: '2025-2026 Board',
+              members: [
+                { name: 'Alexis Baffour Owusu Annor', role: 'President', img: '/executives/president.jpeg', piece: '♔' },
+                { name: 'Alpatson Cobbina Siaw', role: 'Vice President', img: '/executives/Vice_president.jpeg', piece: '♕' },
+                { name: 'Precious Paulina Adjei', role: 'Secretary', img: '/executives/precious.jpeg', piece: '♗' },
+                { name: 'Jubilee Roxsanne Bleboo', role: 'Financial Secretary', img: '/executives/Jubilee_Roxsanne_Bleboo.jpeg', piece: '♖' },
+                { name: 'Queenstar Esenam Adjoa Sobo', role: 'Media Officer', img: '/executives/Media.jpeg', piece: '♘' },
+                { name: 'Emmanuel Nana Kofi Oppong', role: 'Organising Secretary', img: '/executives/organising_secretary.jpeg', piece: '♗' },
+              ]
+            },
             {
               year: '2023-2024 Board',
               members: [
